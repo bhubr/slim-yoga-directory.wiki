@@ -21,7 +21,8 @@
 - By style:
   - http://yogadirectory.ext/by-style/france/ashtanga
 - By school and person:
-  - http://yogadirectory.ext/schools/france/aray-rennes/
+  - http://yogadirectory.ext/schools/france/aray-rennes/ (Beware: some schools are across various places...)
   - http://yogadirectory.ext/schools/france/yo******-saint-malo/
   - http://yogadirectory.ext/people/france/benoit-hubert-toulouse/
   - http://yogadirectory.ext/people/france/machin-bidule-paris/
+
