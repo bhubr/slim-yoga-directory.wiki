@@ -8,6 +8,7 @@
 - Country
 - City
 - State
+- Style
 
 ### URLs
 
